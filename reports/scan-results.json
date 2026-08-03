@@ -1,0 +1,236 @@
+{
+  "target": "https://play.google.com/store/apps/details?id=co.level.app",
+  "hostname": "play.google.com",
+  "protocol": "https:",
+  "port": 443,
+  "isIp": false,
+  "isApk": false,
+  "timestamp": "2026-08-03T07:03:35.134Z",
+  "nmap": {
+    "raw": "Starting Nmap 7.95 ( https://nmap.org ) at 2026-08-03 12:33 IST\nNmap scan report for play.google.com (142.250.118.100)\nHost is up (0.13s latency).\nOther addresses for play.google.com (not scanned): 2404:6800:4002:81d::200e 142.250.118.139 142.250.118.102 142.250.118.113 142.250.118.101 142.250.118.138\nrDNS record for 142.250.118.100: nu-in-f100.1e100.net\nNot shown: 998 filtered tcp ports (no-response)\nSome closed ports may be reported as filtered due to --defeat-rst-ratelimit\nPORT    STATE SERVICE   VERSION\n80/tcp  open  http      gws\n443/tcp open  ssl/https gws\n2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :\n==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============\nSF-Port80-TCP:V=7.95%I=7%D=8/3%Time=6A703D5B%P=x86_64-pc-linux-gnu%r(GetRe\nSF:quest,26C1,\"HTTP/1\\.0\\x20200\\x20OK\\r\\nContent-Type:\\x20text/html;\\x20ch\nSF:arset=ISO-8859-1\\r\\nDate:\\x20Mon,\\x2003\\x20Aug\\x202026\\x2007:03:55\\x20G\nSF:MT\\r\\nExpires:\\x20-1\\r\\nCache-Control:\\x20private,\\x20max-age=0\\r\\nCont\nSF:ent-Security-Policy-Report-Only:\\x20object-src\\x20'none';base-uri\\x20's\nSF:elf';script-src\\x20'nonce-523XbABSEm5BGyHP6yvetQ'\\x20'strict-dynamic'\\x\nSF:20'report-sample'\\x20'unsafe-eval'\\x20'unsafe-inline'\\x20https:\\x20http\nSF::;report-uri\\x20https://csp\\.withgoogle\\.com/csp/gws/other-hp\\r\\nP3P:\\x\nSF:20CP=\\\"This\\x20is\\x20not\\x20a\\x20P3P\\x20policy!\\x20See\\x20g\\.co/p3phelp\nSF:\\x20for\\x20more\\x20info\\.\\\"\\r\\nServer:\\x20gws\\r\\nX-XSS-Protection:\\x200\nSF:\\r\\nX-Frame-Options:\\x20SAMEORIGIN\\r\\nSet-Cookie:\\x20__Secure-STRP=ANmZ\nSF:wa15JCDAY4Y7eToj3BkakJDQDr0GBzL9dlq9c-O1gW7fPNq65JdaRO57ySvGUYyt-uhZEaG\nSF:3hdnUN-d01lC-IjdqJyAdYg;\\x20expires=Mon,\\x2003-Aug-2026\\x2007:08:55\\x20\nSF:GMT;\\x20path=/;\\x20domain=\\.google\\.com;\\x20Secure;\\x20SameSite=strict\\\nSF:r\\nSet-Cookie:\\x20AEC=AdJVEauGwuf2vGIh9cHRMGZBrF77Ingh1L5LqBF98g70pqZIg\nSF:z7rq9cCCBA;\\x20expires=Sat,\\x2030-Jan-2027\\x2007:03:55\\x20GMT;\\x20path=\nSF:/;\\x20domain=\\.google\\.com;\\x20Secure;\\x20HttpOn\")%r(HTTPOptions,6DC,\"H\nSF:TTP/1\\.0\\x20405\\x20Method\\x20Not\\x20Allowed\\r\\nContent-Type:\\x20text/ht\nSF:ml;\\x20charset=UTF-8\\r\\nReferrer-Policy:\\x20no-referrer\\r\\nContent-Leng\nSF:th:\\x201592\\r\\nDate:\\x20Mon,\\x2003\\x20Aug\\x202026\\x2007:03:55\\x20GMT\\r\\\nSF:n\\r\\n<!DOCTYPE\\x20html>\\n<html\\x20lang=en>\\n\\x20\\x20<meta\\x20charset=ut\nSF:f-8>\\n\\x20\\x20<meta\\x20name=viewport\\x20content=\\\"initial-scale=1,\\x20m\nSF:inimum-scale=1,\\x20width=device-width\\\">\\n\\x20\\x20<title>Error\\x20405\\x\nSF:20\\(Method\\x20Not\\x20Allowed\\)!!1</title>\\n\\x20\\x20<style>\\n\\x20\\x20\\x2\nSF:0\\x20\\*{margin:0;padding:0}html,code{font:15px/22px\\x20arial,sans-serif\nSF:}html{background:#fff;color:#222;padding:15px}body{margin:7%\\x20auto\\x2\nSF:00;max-width:390px;min-height:180px;padding:30px\\x200\\x2015px}\\*\\x20>\\x\nSF:20body{background:url\\(//www\\.google\\.com/images/errors/robot\\.png\\)\\x2\nSF:0100%\\x205px\\x20no-repeat;padding-right:205px}p{margin:11px\\x200\\x2022p\nSF:x;overflow:hidden}ins{color:#777;text-decoration:none}a\\x20img{border:0\nSF:}@media\\x20screen\\x20and\\x20\\(max-width:772px\\){body{background:none;ma\nSF:rgin-top:0;max-width:none;padding-right:0}}#logo{background:url\\(//www\\\nSF:.google\\.com/images/branding\");\n==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============\nSF-Port443-TCP:V=7.95%T=SSL%I=7%D=8/3%Time=6A703D62%P=x86_64-pc-linux-gnu%\nSF:r(GetRequest,27CC,\"HTTP/1\\.0\\x20200\\x20OK\\r\\nContent-Type:\\x20text/html\nSF:;\\x20charset=ISO-8859-1\\r\\nDate:\\x20Mon,\\x2003\\x20Aug\\x202026\\x2007:04:\nSF:01\\x20GMT\\r\\nExpires:\\x20-1\\r\\nCache-Control:\\x20private,\\x20max-age=0\\\nSF:r\\nContent-Security-Policy-Report-Only:\\x20object-src\\x20'none';base-ur\nSF:i\\x20'self';script-src\\x20'nonce-MFedcYeleB5NaIdamxLMsQ'\\x20'strict-dyn\nSF:amic'\\x20'report-sample'\\x20'unsafe-eval'\\x20'unsafe-inline'\\x20https:\\\nSF:x20http:;report-uri\\x20https://csp\\.withgoogle\\.com/csp/gws/other-hp\\r\\\nSF:nAccept-CH:\\x20Sec-CH-Prefers-Color-Scheme\\r\\nP3P:\\x20CP=\\\"This\\x20is\\x\nSF:20not\\x20a\\x20P3P\\x20policy!\\x20See\\x20g\\.co/p3phelp\\x20for\\x20more\\x20\nSF:info\\.\\\"\\r\\nServer:\\x20gws\\r\\nX-XSS-Protection:\\x200\\r\\nX-Frame-Options\nSF::\\x20SAMEORIGIN\\r\\nSet-Cookie:\\x20__Secure-STRP=ANmZwa2QgffQnzJu7sC15I7\nSF:Jr_zuC4PDvEESTSaESXJ1H8Yg6B8akyNm81bKpD69l5p3mc-wy_gYq0IMv1Q5TOvT3FcFLz\nSF:HsW7d9;\\x20expires=Mon,\\x2003-Aug-2026\\x2007:09:01\\x20GMT;\\x20path=/;\\x\nSF:20domain=\\.google\\.com;\\x20Secure;\\x20SameSite=strict\\r\\nSet-Cookie:\\x2\nSF:0AEC=AdJVEau1wpOI8KbqipplVBpC-Vc-oYhtPE0Sqo4AZxQPyWloHy3eC3ts6A;\\x20exp\nSF:ires=Sat,\\x2030-Jan-2027\\x2007:04:01\\x20GMT;\\x20p\")%r(TerminalServerCoo\nSF:kie,B3,\"HTTP/1\\.0\\x20400\\x20Bad\\x20Request\\r\\nContent-Length:\\x2054\\r\\n\nSF:Content-Type:\\x20text/html;\\x20charset=UTF-8\\r\\nDate:\\x20Mon,\\x2003\\x20\nSF:Aug\\x202026\\x2007:04:19\\x20GMT\\r\\n\\r\\n<html><title>Error\\x20400\\x20\\(Ba\nSF:d\\x20Request\\)!!1</title></html>\")%r(TLSSessionReq,B3,\"HTTP/1\\.0\\x20400\nSF:\\x20Bad\\x20Request\\r\\nContent-Length:\\x2054\\r\\nContent-Type:\\x20text/ht\nSF:ml;\\x20charset=UTF-8\\r\\nDate:\\x20Mon,\\x2003\\x20Aug\\x202026\\x2007:04:19\\\nSF:x20GMT\\r\\n\\r\\n<html><title>Error\\x20400\\x20\\(Bad\\x20Request\\)!!1</title\nSF:></html>\")%r(SMBProgNeg,B3,\"HTTP/1\\.0\\x20400\\x20Bad\\x20Request\\r\\nConte\nSF:nt-Length:\\x2054\\r\\nContent-Type:\\x20text/html;\\x20charset=UTF-8\\r\\nDat\nSF:e:\\x20Mon,\\x2003\\x20Aug\\x202026\\x2007:04:20\\x20GMT\\r\\n\\r\\n<html><title>\nSF:Error\\x20400\\x20\\(Bad\\x20Request\\)!!1</title></html>\");\n\nService detection performed. Please report any incorrect results at https://nmap.org/submit/ .\nNmap done: 1 IP address (1 host up) scanned in 94.90 seconds\n",
+    "ports": [
+      {
+        "port": "80/tcp",
+        "service": "http",
+        "info": "gws"
+      },
+      {
+        "port": "443/tcp",
+        "service": "ssl/https",
+        "info": "gws"
+      }
+    ]
+  },
+  "nikto": {
+    "raw": "- Nikto v2.6.0\n---------------------------------------------------------------------------\n+ Target IP:          192.178.158.113\n+ Target Hostname:    play.google.com\n+ Target Port:        443\n---------------------------------------------------------------------------\n+ SSL Info:           Subject:  /CN=*.google.com\n                      CN:       *.google.com\n                      SAN:      *.google.com, *.appengine.google.com, *.bdn.dev, *.origin-test.bdn.dev, *.cloud.google.com, *.crowdsource.google.com, *.datacompute.google.com, *.google.ca, *.google.cl, *.google.co.in, *.google.co.jp, *.google.co.uk, *.google.com.ar, *.google.com.au, *.google.com.br, *.google.com.co, *.google.com.mx, *.google.com.tr, *.google.com.vn, *.google.de, *.google.es, *.google.fr, *.google.hu, *.google.it, *.google.nl, *.google.pl, *.google.pt, *.gemini.cloud.google.com, *.gstatic.com, *.metric.gstatic.com, *.gvt1.com, *.gcpcdn.gvt1.com, *.gvt2.com, *.gcp.gvt2.com, *.url.google.com, *.youtube-nocookie.com, *.ytimg.com, ai.android, android.com, *.android.com, *.flash.android.com, g.co, *.g.co, goo.gl, www.goo.gl, google-analytics.com, *.google-analytics.com, google.com, googlecommerce.com, *.googlecommerce.com, urchin.com, *.urchin.com, youtu.be, youtube.com, *.youtube.com, music.youtube.com, *.music.youtube.com, youtubeeducation.com, *.youtubeeducation.com, youtubekids.com, *.youtubekids.com, yt.be, *.yt.be, android.clients.google.com, *.aistudio.google.com\n                      Ciphers:  TLS_AES_256_GCM_SHA384\n                      Issuer:   /C=US/O=Google Trust Services/CN=WR2\n+ Platform:           Unknown\n+ Start Time:         2026-08-03 12:35:12 (GMT5.5)\n---------------------------------------------------------------------------\n+ Server: ESF\n+ Multiple IPs found: 192.178.158.113, 192.178.158.102, 192.178.158.100, 192.178.158.139, 192.178.158.101, 192.178.158.138, 2404:6800:4002:81d::200e\n+ ERROR: Failed to check for updates: 403\n+ [011799] /store/apps/details/: An alt-svc header was found which is advertising . The endpoint is: ''. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/alt-svc\n+ No CGI Directories found (use '-C all' to force check all possible dirs). CGI tests skipped.\n+ [999962] /: Server banner changed from 'ESF' to 'sffe'.\n+ [999966] /store/apps/details/: The Content-Encoding header is set to \"deflate\" which may mean that the server is vulnerable to the BREACH attack. See: http://breachattack.com/\n+ [013587] /store/apps/details/: Suggested security header missing: content-security-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP\n+ [013587] /store/apps/details/: Suggested security header missing: referrer-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy\n+ [013587] /store/apps/details/: Suggested security header missing: permissions-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy\n",
+    "findings": [
+      {
+        "id": "011799",
+        "description": "/store/apps/details/: An alt-svc header was found which is advertising . The endpoint is: ''. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/alt-svc"
+      },
+      {
+        "id": "999962",
+        "description": "/: Server banner changed from 'ESF' to 'sffe'."
+      },
+      {
+        "id": "999966",
+        "description": "/store/apps/details/: The Content-Encoding header is set to \"deflate\" which may mean that the server is vulnerable to the BREACH attack. See: http://breachattack.com/"
+      },
+      {
+        "id": "013587",
+        "description": "/store/apps/details/: Suggested security header missing: content-security-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP"
+      },
+      {
+        "id": "013587",
+        "description": "/store/apps/details/: Suggested security header missing: referrer-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy"
+      },
+      {
+        "id": "013587",
+        "description": "/store/apps/details/: Suggested security header missing: permissions-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy"
+      }
+    ]
+  },
+  "curlChecks": [
+    {
+      "check": "base-url",
+      "url": "https:://play.google.com",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000016s",
+      "statusCode": 0
+    },
+    {
+      "check": "robots-txt",
+      "url": "https:://play.google.com/robots.txt",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000018s",
+      "statusCode": 0
+    },
+    {
+      "check": "sitemap-xml",
+      "url": "https:://play.google.com/sitemap.xml",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000013s",
+      "statusCode": 0
+    },
+    {
+      "check": "dot-env-exposure",
+      "url": "https:://play.google.com/.env",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000013s",
+      "statusCode": 0
+    },
+    {
+      "check": "admin-panel",
+      "url": "https:://play.google.com/admin",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000012s",
+      "statusCode": 0
+    },
+    {
+      "check": "git-config-exposure",
+      "url": "https:://play.google.com/.git/config",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000012s",
+      "statusCode": 0
+    },
+    {
+      "check": "api-endpoint",
+      "url": "https:://play.google.com/api",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000013s",
+      "statusCode": 0
+    },
+    {
+      "check": "debug-endpoint",
+      "url": "https:://play.google.com/debug",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000013s",
+      "statusCode": 0
+    },
+    {
+      "check": "phpinfo-exposure",
+      "url": "https:://play.google.com/phpinfo.php",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000013s",
+      "statusCode": 0
+    },
+    {
+      "check": "wp-login-exposure",
+      "url": "https:://play.google.com/wp-login.php",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000018s",
+      "statusCode": 0
+    },
+    {
+      "check": "server-status-exposure",
+      "url": "https:://play.google.com/server-status",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000015s",
+      "statusCode": 0
+    },
+    {
+      "check": "security-txt",
+      "url": "https:://play.google.com/.well-known/security.txt",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000016s",
+      "statusCode": 0
+    },
+    {
+      "check": "spring-actuator",
+      "url": "https:://play.google.com/actuator/health",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000015s",
+      "statusCode": 0
+    },
+    {
+      "check": "graphql-endpoint",
+      "url": "https:://play.google.com/graphql",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000014s",
+      "statusCode": 0
+    },
+    {
+      "check": "swagger-ui",
+      "url": "https:://play.google.com/swagger-ui.html",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000027s",
+      "statusCode": 0
+    },
+    {
+      "check": "api-user-endpoint",
+      "url": "https:://play.google.com/api/v1/users",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000015s",
+      "statusCode": 0
+    },
+    {
+      "check": "backup-endpoint",
+      "url": "https:://play.google.com/backup",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000018s",
+      "statusCode": 0
+    },
+    {
+      "check": "config-exposure",
+      "url": "https:://play.google.com/config",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000015s",
+      "statusCode": 0
+    },
+    {
+      "check": "test-endpoint",
+      "url": "https:://play.google.com/test",
+      "passed": false,
+      "details": "HTTP 0, 0 bytes, 0.000015s",
+      "statusCode": 0
+    },
+    {
+      "check": "security-headers",
+      "url": "https:://play.google.com",
+      "headers": {},
+      "missing": [
+        "X-Content-Type-Options",
+        "X-Frame-Options",
+        "Content-Security-Policy",
+        "Strict-Transport-Security",
+        "X-XSS-Protection",
+        "Referrer-Policy",
+        "Permissions-Policy",
+        "Cross-Origin-Opener-Policy",
+        "Cross-Origin-Embedder-Policy",
+        "Cross-Origin-Resource-Policy",
+        "Origin-Agent-Cluster"
+      ],
+      "present": []
+    }
+  ],
+  "cves": [],
+  "mobileScannerSuggestions": [],
+  "summary": {
+    "totalFindings": 17,
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "curlFailures": [],
+  "headerCheck": {
+    "check": "security-headers",
+    "url": "https:://play.google.com",
+    "headers": {},
+    "missing": [
+      "X-Content-Type-Options",
+      "X-Frame-Options",
+      "Content-Security-Policy",
+      "Strict-Transport-Security",
+      "X-XSS-Protection",
+      "Referrer-Policy",
+      "Permissions-Policy",
+      "Cross-Origin-Opener-Policy",
+      "Cross-Origin-Embedder-Policy",
+      "Cross-Origin-Resource-Policy",
+      "Origin-Agent-Cluster"
+    ],
+    "present": []
+  }
+}

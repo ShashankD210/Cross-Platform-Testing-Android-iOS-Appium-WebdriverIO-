@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vulnerability Scan Report - https://play.google.com/store/apps/details?id=co.level.app</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 1200px; margin: 0 auto; padding: 20px; background: #f5f5f5; color: #333; }
+  h1 { color: #d32f2f; border-bottom: 3px solid #d32f2f; padding-bottom: 10px; }
+  h2 { color: #1976d2; margin-top: 30px; border-bottom: 2px solid #e0e0e0; padding-bottom: 5px; }
+  h3 { color: #388e3c; margin-top: 20px; }
+  .summary { display: flex; gap: 15px; flex-wrap: wrap; margin: 20px 0; }
+  .summary-card { background: white; border-radius: 8px; padding: 15px 25px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); text-align: center; min-width: 120px; }
+  .summary-card .number { font-size: 2em; font-weight: bold; }
+  .summary-card.critical .number { color: #d32f2f; }
+  .summary-card.high .number { color: #f57c00; }
+  .summary-card.medium .number { color: #fbc02d; }
+  .summary-card.low .number { color: #388e3c; }
+  .summary-card.total .number { color: #1976d2; }
+  table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin: 10px 0; }
+  th, td { padding: 10px 15px; text-align: left; border-bottom: 1px solid #e0e0e0; }
+  th { background: #1976d2; color: white; }
+  tr.pass { background: #e8f5e9; }
+  tr.fail { background: #ffebee; }
+  tr.critical { background: #ffcdd2; }
+  tr.medium { background: #fff9c4; }
+  tr.low { background: #e8f5e9; }
+  .meta { color: #666; font-size: 0.9em; margin: 5px 0; }
+  .timestamp { color: #999; font-size: 0.8em; margin-top: 20px; }
+  pre { background: #263238; color: #eeffff; padding: 15px; border-radius: 4px; overflow-x: auto; font-size: 0.85em; }
+  .scanner-card { background: white; border-radius: 8px; padding: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin: 10px 0; }
+  .scanner-card h3 { margin-top: 0; }
+  .scanner-card.installed { border-left: 4px solid #388e3c; }
+  .scanner-card.not-installed { border-left: 4px solid #d32f2f; }
+  .scanner-card code { background: #f5f5f5; padding: 2px 6px; border-radius: 3px; font-size: 0.9em; }
+  .details { background: white; border-radius: 8px; padding: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin: 10px 0; }
+  .details table { margin: 0; }
+</style>
+</head>
+<body>
+<h1>&#x1f6e1; Vulnerability Scan Report</h1>
+<p class="meta"><strong>Target:</strong> https://play.google.com/store/apps/details?id=co.level.app</p>
+<p class="meta"><strong>Hostname:</strong> play.google.com | <strong>Protocol:</strong> https: | <strong>Port:</strong> 443</p>
+<p class="meta"><strong>IP Address:</strong> No | <strong>Mobile App:</strong> No | <strong>Timestamp:</strong> 2026-08-03T07:03:35.134Z</p>
+
+<div class="summary">
+  <div class="summary-card total"><div class="number">17</div>Total</div>
+  <div class="summary-card critical"><div class="number">0</div>Critical</div>
+  <div class="summary-card high"><div class="number">0</div>High</div>
+  <div class="summary-card medium"><div class="number">0</div>Medium</div>
+  <div class="summary-card low"><div class="number">0</div>Low</div>
+</div>
+
+<h2>&#x1f50d; Nmap Port Scan</h2>
+<p class="meta">Open ports detected on play.google.com</p>
+<table>
+<tr><th>Port</th><th>Service</th><th>Info</th></tr>
+<tr><td>80/tcp</td><td>http</td><td>gws</td></tr><tr><td>443/tcp</td><td>ssl/https</td><td>gws</td></tr>
+</table>
+
+<h2>&#x1f6e1; Nikto Web Vulnerabilities</h2>
+<p class="meta">Nikto scan results for https://play.google.com/store/apps/details?id=co.level.app</p>
+<table>
+<tr><th>ID</th><th>Description</th></tr>
+<tr><td>011799</td><td>/store/apps/details/: An alt-svc header was found which is advertising . The endpoint is: &#39;&#39;. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/alt-svc</td></tr><tr><td>999962</td><td>/: Server banner changed from &#39;ESF&#39; to &#39;sffe&#39;.</td></tr><tr><td>999966</td><td>/store/apps/details/: The Content-Encoding header is set to &quot;deflate&quot; which may mean that the server is vulnerable to the BREACH attack. See: http://breachattack.com/</td></tr><tr><td>013587</td><td>/store/apps/details/: Suggested security header missing: content-security-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP</td></tr><tr><td>013587</td><td>/store/apps/details/: Suggested security header missing: referrer-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy</td></tr><tr><td>013587</td><td>/store/apps/details/: Suggested security header missing: permissions-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy</td></tr>
+</table>
+
+<h2>&#x1f50c; URL Exposure Checks</h2>
+<table>
+<tr><th>Check</th><th>Details</th><th>Status Code</th><th>Status</th></tr>
+<tr class="fail"><td>base-url</td><td>HTTP 0, 0 bytes, 0.000016s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>robots-txt</td><td>HTTP 0, 0 bytes, 0.000018s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>sitemap-xml</td><td>HTTP 0, 0 bytes, 0.000013s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>dot-env-exposure</td><td>HTTP 0, 0 bytes, 0.000013s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>admin-panel</td><td>HTTP 0, 0 bytes, 0.000012s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>git-config-exposure</td><td>HTTP 0, 0 bytes, 0.000012s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>api-endpoint</td><td>HTTP 0, 0 bytes, 0.000013s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>debug-endpoint</td><td>HTTP 0, 0 bytes, 0.000013s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>phpinfo-exposure</td><td>HTTP 0, 0 bytes, 0.000013s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>wp-login-exposure</td><td>HTTP 0, 0 bytes, 0.000018s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>server-status-exposure</td><td>HTTP 0, 0 bytes, 0.000015s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>security-txt</td><td>HTTP 0, 0 bytes, 0.000016s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>spring-actuator</td><td>HTTP 0, 0 bytes, 0.000015s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>graphql-endpoint</td><td>HTTP 0, 0 bytes, 0.000014s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>swagger-ui</td><td>HTTP 0, 0 bytes, 0.000027s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>api-user-endpoint</td><td>HTTP 0, 0 bytes, 0.000015s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>backup-endpoint</td><td>HTTP 0, 0 bytes, 0.000018s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>config-exposure</td><td>HTTP 0, 0 bytes, 0.000015s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>test-endpoint</td><td>HTTP 0, 0 bytes, 0.000015s</td><td></td><td>&#x274C;</td></tr><tr class="fail"><td>security-headers</td><td></td><td></td><td>&#x274C;</td></tr>
+</table>
+
+<h2>&#x1f6e0; Security Headers</h2>
+<table>
+<tr><th>Header</th><th>Status</th></tr>
+
+<tr class="fail"><td>X-Content-Type-Options</td><td>Missing</td></tr><tr class="fail"><td>X-Frame-Options</td><td>Missing</td></tr><tr class="fail"><td>Content-Security-Policy</td><td>Missing</td></tr><tr class="fail"><td>Strict-Transport-Security</td><td>Missing</td></tr><tr class="fail"><td>X-XSS-Protection</td><td>Missing</td></tr><tr class="fail"><td>Referrer-Policy</td><td>Missing</td></tr><tr class="fail"><td>Permissions-Policy</td><td>Missing</td></tr><tr class="fail"><td>Cross-Origin-Opener-Policy</td><td>Missing</td></tr><tr class="fail"><td>Cross-Origin-Embedder-Policy</td><td>Missing</td></tr><tr class="fail"><td>Cross-Origin-Resource-Policy</td><td>Missing</td></tr><tr class="fail"><td>Origin-Agent-Cluster</td><td>Missing</td></tr>
+</table>
+
+<h2>&#x1f4c4; Known CVEs</h2>
+<table>
+<tr><th>CVE ID</th><th>CVSS</th><th>Summary</th><th>Published</th></tr>
+<tr><td colspan="4">No CVEs found</td></tr>
+</table>
+
+
+
+<h2>&#x1f4ca; Raw nmap Output</h2>
+<pre>Starting Nmap 7.95 ( https://nmap.org ) at 2026-08-03 12:33 IST
+Nmap scan report for play.google.com (142.250.118.100)
+Host is up (0.13s latency).
+Other addresses for play.google.com (not scanned): 2404:6800:4002:81d::200e 142.250.118.139 142.250.118.102 142.250.118.113 142.250.118.101 142.250.118.138
+rDNS record for 142.250.118.100: nu-in-f100.1e100.net
+Not shown: 998 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT    STATE SERVICE   VERSION
+80/tcp  open  http      gws
+443/tcp open  ssl/https gws
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.95%I=7%D=8/3%Time=6A703D5B%P=x86_64-pc-linux-gnu%r(GetRe
+SF:quest,26C1,&quot;HTTP/1\.0\x20200\x20OK\r\nContent-Type:\x20text/html;\x20ch
+SF:arset=ISO-8859-1\r\nDate:\x20Mon,\x2003\x20Aug\x202026\x2007:03:55\x20G
+SF:MT\r\nExpires:\x20-1\r\nCache-Control:\x20private,\x20max-age=0\r\nCont
+SF:ent-Security-Policy-Report-Only:\x20object-src\x20&#39;none&#39;;base-uri\x20&#39;s
+SF:elf&#39;;script-src\x20&#39;nonce-523XbABSEm5BGyHP6yvetQ&#39;\x20&#39;strict-dynamic&#39;\x
+SF:20&#39;report-sample&#39;\x20&#39;unsafe-eval&#39;\x20&#39;unsafe-inline&#39;\x20https:\x20http
+SF::;report-uri\x20https://csp\.withgoogle\.com/csp/gws/other-hp\r\nP3P:\x
+SF:20CP=\&quot;This\x20is\x20not\x20a\x20P3P\x20policy!\x20See\x20g\.co/p3phelp
+SF:\x20for\x20more\x20info\.\&quot;\r\nServer:\x20gws\r\nX-XSS-Protection:\x200
+SF:\r\nX-Frame-Options:\x20SAMEORIGIN\r\nSet-Cookie:\x20__Secure-STRP=ANmZ
+SF:wa15JCDAY4Y7eToj3BkakJDQDr0GBzL9dlq9c-O1gW7fPNq65JdaRO57ySvGUYyt-uhZEaG
+SF:3hdnUN-d01lC-IjdqJyAdYg;\x20expires=Mon,\x2003-Aug-2026\x2007:08:55\x20
+SF:GMT;\x20path=/;\x20domain=\.google\.com;\x20Secure;\x20SameSite=strict\
+SF:r\nSet-Cookie:\x20AEC=AdJVEauGwuf2vGIh9cHRMGZBrF77Ingh1L5LqBF98g70pqZIg
+SF:z7rq9cCCBA;\x20expires=Sat,\x2030-Jan-2027\x2007:03:55\x20GMT;\x20path=
+SF:/;\x20domain=\.google\.com;\x20Secure;\x20HttpOn&quot;)%r(HTTPOptions,6DC,&quot;H
+SF:TTP/1\.0\x20405\x20Method\x20Not\x20Allowed\r\nContent-Type:\x20text/ht
+SF:ml;\x20charset=UTF-8\r\nReferrer-Policy:\x20no-referrer\r\nContent-Leng
+SF:th:\x201592\r\nDate:\x20Mon,\x2003\x20Aug\x202026\x2007:03:55\x20GMT\r\
+SF:n\r\n&lt;!DOCTYPE\x20html&gt;\n&lt;html\x20lang=en&gt;\n\x20\x20&lt;meta\x20charset=ut
+SF:f-8&gt;\n\x20\x20&lt;meta\x20name=viewport\x20content=\&quot;initial-scale=1,\x20m
+SF:inimum-scale=1,\x20width=device-width\&quot;&gt;\n\x20\x20&lt;title&gt;Error\x20405\x
+SF:20\(Method\x20Not\x20Allowed\)!!1&lt;/title&gt;\n\x20\x20&lt;style&gt;\n\x20\x20\x2
+SF:0\x20\*{margin:0;padding:0}html,code{font:15px/22px\x20arial,sans-serif
+SF:}html{background:#fff;color:#222;padding:15px}body{margin:7%\x20auto\x2
+SF:00;max-width:390px;min-height:180px;padding:30px\x200\x2015px}\*\x20&gt;\x
+SF:20body{background:url\(//www\.google\.com/images/errors/robot\.png\)\x2
+SF:0100%\x205px\x20no-repeat;padding-right:205px}p{margin:11px\x200\x2022p
+SF:x;overflow:hidden}ins{color:#777;text-decoration:none}a\x20img{border:0
+SF:}@media\x20screen\x20and\x20\(max-width:772px\){body{background:none;ma
+SF:rgin-top:0;max-width:none;padding-right:0}}#logo{background:url\(//www\
+SF:.google\.com/images/branding&quot;);
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.95%T=SSL%I=7%D=8/3%Time=6A703D62%P=x86_64-pc-linux-gnu%
+SF:r(GetRequest,27CC,&quot;HTTP/1\.0\x20200\x20OK\r\nContent-Type:\x20text/html
+SF:;\x20charset=ISO-8859-1\r\nDate:\x20Mon,\x2003\x20Aug\x202026\x2007:04:
+SF:01\x20GMT\r\nExpires:\x20-1\r\nCache-Control:\x20private,\x20max-age=0\
+SF:r\nContent-Security-Policy-Report-Only:\x20object-src\x20&#39;none&#39;;base-ur
+SF:i\x20&#39;self&#39;;script-src\x20&#39;nonce-MFedcYeleB5NaIdamxLMsQ&#39;\x20&#39;strict-dyn
+SF:amic&#39;\x20&#39;report-sample&#39;\x20&#39;unsafe-eval&#39;\x20&#39;unsafe-inline&#39;\x20https:\
+SF:x20http:;report-uri\x20https://csp\.withgoogle\.com/csp/gws/other-hp\r\
+SF:nAccept-CH:\x20Sec-CH-Prefers-Color-Scheme\r\nP3P:\x20CP=\&quot;This\x20is\x
+SF:20not\x20a\x20P3P\x20policy!\x20See\x20g\.co/p3phelp\x20for\x20more\x20
+SF:info\.\&quot;\r\nServer:\x20gws\r\nX-XSS-Protection:\x200\r\nX-Frame-Options
+SF::\x20SAMEORIGIN\r\nSet-Cookie:\x20__Secure-STRP=ANmZwa2QgffQnzJu7sC15I7
+SF:Jr_zuC4PDvEESTSaESXJ1H8Yg6B8akyNm81bKpD69l5p3mc-wy_gYq0IMv1Q5TOvT3FcFLz
+SF:HsW7d9;\x20expires=Mon,\x2003-Aug-2026\x2007:09:01\x20GMT;\x20path=/;\x
+SF:20domain=\.google\.com;\x20Secure;\x20SameSite=strict\r\nSet-Cookie:\x2
+SF:0AEC=AdJVEau1wpOI8KbqipplVBpC-Vc-oYhtPE0Sqo4AZxQPyWloHy3eC3ts6A;\x20exp
+SF:ires=Sat,\x2030-Jan-2027\x2007:04:01\x20GMT;\x20p&quot;)%r(TerminalServerCoo
+SF:kie,B3,&quot;HTTP/1\.0\x20400\x20Bad\x20Request\r\nContent-Length:\x2054\r\n
+SF:Content-Type:\x20text/html;\x20charset=UTF-8\r\nDate:\x20Mon,\x2003\x20
+SF:Aug\x202026\x2007:04:19\x20GMT\r\n\r\n&lt;html&gt;&lt;title&gt;Error\x20400\x20\(Ba
+SF:d\x20Request\)!!1&lt;/title&gt;&lt;/html&gt;&quot;)%r(TLSSessionReq,B3,&quot;HTTP/1\.0\x20400
+SF:\x20Bad\x20Request\r\nContent-Length:\x2054\r\nContent-Type:\x20text/ht
+SF:ml;\x20charset=UTF-8\r\nDate:\x20Mon,\x2003\x20Aug\x202026\x2007:04:19\
+SF:x20GMT\r\n\r\n&lt;html&gt;&lt;title&gt;Error\x20400\x20\(Bad\x20Request\)!!1&lt;/title
+SF:&gt;&lt;/html&gt;&quot;)%r(SMBProgNeg,B3,&quot;HTTP/1\.0\x20400\x20Bad\x20Request\r\nConte
+SF:nt-Length:\x2054\r\nContent-Type:\x20text/html;\x20charset=UTF-8\r\nDat
+SF:e:\x20Mon,\x2003\x20Aug\x202026\x2007:04:20\x20GMT\r\n\r\n&lt;html&gt;&lt;title&gt;
+SF:Error\x20400\x20\(Bad\x20Request\)!!1&lt;/title&gt;&lt;/html&gt;&quot;);
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 94.90 seconds
+</pre>
+
+<p class="timestamp">Report generated on 2026-08-03T07:03:35.134Z</p>
+</body>
+</html>

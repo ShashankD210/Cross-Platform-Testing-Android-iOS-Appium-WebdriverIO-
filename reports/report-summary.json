@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-08-03T05:55:49.111Z",
+  "overallStatus": "passed",
+  "total": {
+    "pass": 0,
+    "fail": 0
+  },
+  "platforms": {
+    "android": {
+      "pass": 0,
+      "fail": 0
+    },
+    "ios": {
+      "pass": 0,
+      "fail": 0
+    }
+  },
+  "tests": [],
+  "htmlReport": "/home/maverick/Shashank24-06-2026/Projects/CrossplatformmobiletestingwithAppium/reports/allure-report/index.html",
+  "allureResultsDir": "/home/maverick/Shashank24-06-2026/Projects/CrossplatformmobiletestingwithAppium/reports/allure-results"
+}
